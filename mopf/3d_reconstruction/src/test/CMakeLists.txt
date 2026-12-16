@@ -1,5 +1,5 @@
 project(3d_reconstruction.test)
-cmake_minimum_required(VERSION 2.8)
+cmake_minimum_required(VERSION 3.16)
 set(CMAKE_CXX_FLAGS "-std=c++11")
 
 #aux_source_directory(. SRC_LIST) #cause error
